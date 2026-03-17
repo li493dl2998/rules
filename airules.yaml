@@ -1,0 +1,26 @@
+prepend-rules:
+  # --- OpenAI / ChatGPT ---
+  - DOMAIN-SUFFIX,openai.com,ChatGPT
+  - DOMAIN-SUFFIX,chatgpt.com,ChatGPT
+  - DOMAIN-SUFFIX,oaistatic.com,ChatGPT
+  - DOMAIN-SUFFIX,oaiusercontent.com,ChatGPT
+  - DOMAIN-SUFFIX,ai.com,ChatGPT
+  - DOMAIN-SUFFIX,auth0.com,ChatGPT
+  - DOMAIN-KEYWORD,openai,ChatGPT
+
+  # --- Anthropic / Claude ---
+  - DOMAIN-SUFFIX,anthropic.com,ChatGPT
+  - DOMAIN-SUFFIX,claude.ai,ChatGPT
+  - DOMAIN-KEYWORD,anthropic,ChatGPT
+
+  # --- Google 核心服务 (不含 YouTube) ---
+  - DOMAIN-SUFFIX,google.com,ChatGPT
+  - DOMAIN-SUFFIX,googleapis.com,ChatGPT
+  - DOMAIN-SUFFIX,gstatic.com,ChatGPT
+  - DOMAIN-SUFFIX,googleusercontent.com,ChatGPT
+  - DOMAIN-SUFFIX,google-analytics.com,ChatGPT
+  - DOMAIN-SUFFIX,gvt1.com,ChatGPT
+  - DOMAIN-SUFFIX,google.cn,ChatGPT
+  - DOMAIN-SUFFIX,google.com.hk,ChatGPT
+  - DOMAIN-KEYWORD,google,ChatGPT
+  - DOMAIN-KEYWORD,gmail,ChatGPT
